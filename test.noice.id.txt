@@ -1,2 +1,4 @@
-vless://a92ab071-820a-4240-a45b-354fb224ad02@104.17.3.81:443?encryption=none&security=tls&sni=vless-worker.walimasti6.workers.dev&fp=randomized&type=ws&host=vless-worker.walimasti6.workers.dev&path=%2F36.95.152.58%3D12137#%F0%9F%87%AE%F0%9F%87%A9%20(ID)%20PT%20Telekomunikasi%20Indonesia
-vless://a92ab071-820a-4240-a45b-354fb224ad02@support.zoom.us:443?encryption=none&security=tls&sni=vless-worker.walimasti6.workers.dev&fp=randomized&type=ws&host=vless-worker.walimasti6.workers.dev&path=%2F36.95.152.58%3D12137#%F0%9F%87%AE%F0%9F%87%A9%20(ID)%20PT%20Telekomunikasi%20Indonesia
+trojan://f17527d5-886b-485f-8f13-ebcdbe622cfa@104.17.3.81:443/?type=ws&host=id2.rjvpn.my.id&path=%2Ftrojan&security=tls&sni=id2.rjvpn.my.id#vpsiop-Trojan-WS
+trojan://f17527d5-886b-485f-8f13-ebcdbe622cfa@support.zoom.us:443/?type=ws&host=id2.rjvpn.my.id&path=%2Ftrojan&security=tls&sni=id2.rjvpn.my.id#vpsiop-Trojan-WS
+vless://5302f88d-d2a2-4c49-be20-4341b86495f0@104.17.3.81:443?encryption=none&security=tls&type=ws&host=id2.rjvpn.my.id&sni=id2.rjvpn.my.id&path=/vless#Hedy1-VLESS-WS
+vless://5302f88d-d2a2-4c49-be20-4341b86495f0@support.zoom.us:443?encryption=none&security=tls&type=ws&host=id2.rjvpn.my.id&sni=id2.rjvpn.my.id&path=/vless#Hedy1-VLESS-WS
