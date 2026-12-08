@@ -1,5 +1,3 @@
-trojan://f17527d5-886b-485f-8f13-ebcdbe622cfa@104.17.3.81:443/?type=ws&host=id2.rjvpn.my.id&path=%2Ftrojan&security=tls&sni=id2.rjvpn.my.id#vpsiop-Trojan-WS
-trojan://f17527d5-886b-485f-8f13-ebcdbe622cfa@support.zoom.us:443/?type=ws&host=id2.rjvpn.my.id&path=%2Ftrojan&security=tls&sni=id2.rjvpn.my.id#vpsiop-Trojan-WS
-vless://5302f88d-d2a2-4c49-be20-4341b86495f0@104.17.3.81:443?encryption=none&security=tls&type=ws&host=id2.rjvpn.my.id&sni=id2.rjvpn.my.id&path=/vless#Hedy1-VLESS-WS
-vless://5302f88d-d2a2-4c49-be20-4341b86495f0@support.zoom.us:443?encryption=none&security=tls&type=ws&host=id2.rjvpn.my.id&sni=id2.rjvpn.my.id&path=/vless#Hedy1-VLESS-WS
-trojan://8ea7ca79-02e1-4b10-a5ba-44decd0dc35c@104.17.3.81:443?security=tls&type=ws&host=id2.rjvpn.my.id&sni=id2.rjvpn.my.id&path=/trojan#vip976-Trojan-WS
+vless://a86fed3d-4c3a-48db-bccf-f89cca5546d8@104.17.3.81:443?encryption=none&type=ws&host=the.nmazy.edu.pl&security=tls&sni=the.nmazy.edu.pl&path=%2F36.95.152.58%3A12137#1%20%F0%9F%87%AE%F0%9F%87%A9%20PT%20Telekomunikasi%20Indonesia%20WS%20TLS
+vless://a86fed3d-4c3a-48db-bccf-f89cca5546d8@support.zoom.us:443?encryption=none&type=ws&host=the.nmazy.edu.pl&security=tls&sni=the.nmazy.edu.pl&path=%2F36.95.152.58%3A12137#1%20%F0%9F%87%AE%F0%9F%87%A9%20PT%20Telekomunikasi%20Indonesia%20WS%20TLS
+vless://a86fed3d-4c3a-48db-bccf-f89cca5546d8@app.midtrans.com:443?encryption=none&type=ws&host=the.nmazy.edu.pl&security=tls&sni=the.nmazy.edu.pl&path=%2F36.95.152.58%3A12137#1%20%F0%9F%87%AE%F0%9F%87%A9%20PT%20Telekomunikasi%20Indonesia%20WS%20TLS
