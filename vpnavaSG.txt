@@ -1,1 +1,1 @@
-vless://be822724-e13d-466b-8441-cc4b5fec897c@104.17.3.81:443?encryption=none&type=ws&host=the.nmazy.edu.pl&security=tls&sni=the.nmazy.edu.pl&path=%2F129.150.36.188%3A53435#1%20%F0%9F%87%B8%F0%9F%87%AC%20Oracle%20Corporation%20WS%20TLS%20[the]
+vless://be822724-e13d-466b-8441-cc4b5fec897c@104.17.3.81:443?encryption=none&type=ws&host=the.nmazy.edu.pl&security=tls&sni=the.nmazy.edu.pl&path=%2F129.150.36.188%3A53435#1%20%F0%9F%87%B8%F0%9F%87%AC%20Oracle%20Corporation%20WS%20TLS%20SG
